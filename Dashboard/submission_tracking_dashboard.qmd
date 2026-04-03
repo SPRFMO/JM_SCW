@@ -1,0 +1,222 @@
+---
+title: "JM Benchmark Workshop 2026 - Paper Submission Tracking"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    embed-resources: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, warning = FALSE, message = FALSE)
+library(tidyverse)
+library(knitr)
+library(kableExtra)
+
+# Paper tracking data
+papers <- tibble::tribble(
+  ~PaperID, ~Title, ~LeadAuthor, ~Contributors, ~Status, ~Submitted, ~DueDate, ~TargetRevision, ~Notes,
+  "BM-01", "Base Assessment Model", "[Lead Name]", "[Co-authors]", "In Preparation", "Not yet", "2026-05-01", "2026-05-05", "Framework and baseline model",
+  "BM-02", "RTMB Implementation", "[Lead Name]", "[Co-authors]", "Not Started", "Not yet", "2026-05-01", "2026-05-05", "Alternative platform implementation",
+  "BM-03", "Indices of Abundance Review", "[Lead Name]", "[Co-authors]", "In Preparation", "Not yet", "2026-05-01", "2026-05-05", "CPUE and acoustic surveys",
+  "BM-04", "Projections & Scenarios", "[Lead Name]", "[Co-authors]", "In Preparation", "Not yet", "2026-05-01", "2026-05-05", "Recruitment dynamics, productivity, F-scenarios"
+)
+
+# Supporting papers
+supporting <- tibble::tribble(
+  ~PaperID, ~Title, ~LeadAuthor, ~Contributors, ~Status, ~Submitted, ~DueDate, ~Notes,
+  "SUP-01", "[Topic]", "[Lead Name]", "[Co-authors]", "Proposed", "Not yet", "2026-05-01", "[Description]",
+  "SUP-02", "[Topic]", "[Lead Name]", "[Co-authors]", "Proposed", "Not yet", "2026-05-01", "[Description]"
+)
+```
+
+## Dashboard Overview
+
+This dashboard tracks the status of working papers for the **SCW16 Jack Mackerel Benchmark Workshop** held in **Lima, Peru, May 18–22, 2026**.
+
+**Key Dates:**
+- **Papers Due:** May 1, 2026
+- **Pre-Workshop Review Materials:** May 5, 2026
+- **Workshop:** May 18–22, 2026
+- **Final Papers Due:** June 1, 2026
+
+---
+
+## Core Working Papers
+
+```{r}
+papers %>%
+  select(PaperID, Title, LeadAuthor, Status, Submitted, Notes) %>%
+  kable(
+    col.names = c("Paper ID", "Title", "Lead Author", "Status", "Submission Date", "Notes"),
+    align = "l",
+    escape = TRUE
+  ) %>%
+  kable_styling(
+    bootstrap_options = c("striped", "hover", "condensed"),
+    full_width = TRUE
+  ) %>%
+  column_spec(1, bold = TRUE, width = "10%") %>%
+  column_spec(4, background = case_when(
+    papers$Status == "Submitted" ~ "#d4edda",
+    papers$Status == "In Preparation" ~ "#fff3cd",
+    papers$Status == "Not Started" ~ "#f8d7da",
+    TRUE ~ "white"
+  ))
+```
+
+**Status Legend:**
+- 🟢 Submitted (green)
+- 🟡 In Preparation (yellow)
+- 🔴 Not Started (red)
+
+---
+
+## Paper Status by Timeline
+
+```{r}
+timeline_data <- papers %>%
+  select(PaperID, Status) %>%
+  group_by(Status) %>%
+  summarise(Count = n(), .groups = "drop")
+
+timeline_data %>%
+  kable(
+    col.names = c("Status", "Number of Papers"),
+    align = "c"
+  ) %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+**Next Milestone:** Papers due **May 1, 2026**
+
+---
+
+## Supporting Papers
+
+```{r}
+supporting %>%
+  select(PaperID, Title, LeadAuthor, Status, Notes) %>%
+  kable(
+    col.names = c("Paper ID", "Title", "Lead Author", "Status", "Notes"),
+    align = "l"
+  ) %>%
+  kable_styling(
+    bootstrap_options = c("striped", "hover", "condensed"),
+    full_width = TRUE
+  ) %>%
+  column_spec(1, bold = TRUE, width = "10%")
+```
+
+---
+
+## Paper Details
+
+### BM-01: Base Assessment Model
+
+**Lead Author:** [Name]
+**Contributors:** [Names]
+**Status:** [Current status]
+**Due Date:** May 1, 2026
+
+**Scope:**
+- Data compilation and reconciliation
+- Assessment model structure and implementation
+- Parameter estimates and diagnostic results
+- Key findings and implications
+
+**Recent Updates:**
+- [Update 1]
+- [Update 2]
+
+---
+
+### BM-02: RTMB Implementation
+
+**Lead Author:** [Name]
+**Contributors:** [Names]
+**Status:** [Current status]
+**Due Date:** May 1, 2026
+
+**Scope:**
+- Model implementation in RTMB
+- Technical documentation
+- Validation against base model
+- Computational efficiency assessment
+
+**Recent Updates:**
+- [Update 1]
+- [Update 2]
+
+---
+
+### BM-03: Indices of Abundance Review
+
+**Lead Author:** [Name]
+**Contributors:** [Names]
+**Status:** [Current status]
+**Due Date:** May 1, 2026
+
+**Scope:**
+- CPUE standardization (sdmTMB, INLA approaches)
+- Acoustic biomass estimates (north area, age composition)
+- Index diagnostics and weighting recommendations
+- Spatio-temporal fleet integration
+
+**Recent Updates:**
+- [Update 1]
+- [Update 2]
+
+---
+
+### BM-04: Projections & Scenarios
+
+**Lead Author:** [Name]
+**Contributors:** [Names]
+**Status:** [Current status]
+**Due Date:** May 1, 2026
+
+**Scope:**
+- Recruitment dynamics and productivity regimes
+- Steepness value scenarios
+- Fishing mortality (F) scenarios
+- Reference points and management implications
+
+**Recent Updates:**
+- [Update 1]
+- [Update 2]
+
+---
+
+## Data Availability Status
+
+| Data Source | Status | Contact | Notes |
+|-------------|--------|---------|-------|
+| North Chile Acoustic | [Available/Pending] | [Contact] | Age composition status |
+| South Chile CPUE | [Available/Pending] | [Contact] | Standardization approach |
+| Peru Fishery Data | [Available/Pending] | [Contact] | Vessels of opportunity |
+| Observer Data | [Available/Pending] | [Contact] | Self-sampling integration |
+
+---
+
+## Key Contacts
+
+| Role | Name | Email | Organization |
+|------|------|-------|--------------|
+| Chair | Dr Jim Ianelli | [email] | NOAA AFSC |
+| [Role] | [Name] | [email] | [Org] |
+| [Role] | [Name] | [email] | [Org] |
+
+---
+
+## Important Notes
+
+- **Communication:** All updates to this dashboard should be communicated to the JM Working Group
+- **Revision Protocol:** Papers can be revised up to May 5, 2026 (pre-workshop circulation)
+- **GitHub:** All final papers should be submitted to the `github.com/SPRFMO/JM_SCW_prep` repository
+- **Questions:** Contact Dr Jim Ianelli for any issues or delays
+
+---
+
+*Dashboard Last Updated: [DATE]*
+*Next Update: [DATE]*

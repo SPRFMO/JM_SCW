@@ -1,0 +1,46 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# R files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Quarto rendering
+/_quarto
+.quarto/
+/_freeze
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Local workspace
+local_drafts/
+scratch/
+temp/
+
+# Sensitive data (uncomment as needed)
+# *.key
+# *.pem
+# .env
+
+# Large binary files
+*.zip
+*.tar.gz
+*.pdf (uncomment if PDFs should not be committed - they can be rendered from .qmd)
+
+# Dependencies
+node_modules/

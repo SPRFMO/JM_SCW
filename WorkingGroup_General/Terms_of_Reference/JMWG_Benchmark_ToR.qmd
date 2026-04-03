@@ -1,0 +1,88 @@
+---
+title: "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026"
+subtitle: "Terms of Reference"
+date: "May 18-22, 2026"
+format:
+  docx: default
+  pdf: default
+  html: default
+---
+
+## Introduction
+
+The SC13 Scientific Committee (September 2025) endorsed support for a jack mackerel assessment benchmark workshop. The SC identified high-priority topics to be addressed, including advances in acoustic sampling and age composition, alternative standardization approaches for CPUE indices, spatio-temporal modeling of fleet data, comprehensive evaluation of abundance estimates, consideration of bycatch impacts, and assessment of management procedure scenarios. This benchmark will synthesize current knowledge, integrate new data sources and methodological approaches, and provide a science-based foundation for future management decisions.
+
+## Date and Format
+
+The Benchmark Workshop will be held in Lima, Peru, from 18–22 May 2026. A hybrid format will accommodate both in-person and virtual participation.
+
+## Objective
+
+To conduct a peer-reviewed benchmark assessment of jack mackerel stock status that addresses the high-priority topics identified by SC13. The workshop will develop and document a base assessment model, evaluate alternative analytical approaches, validate abundance indices, clarify key model assumptions, and generate biological reference points and management procedure scenarios for use in management strategy evaluation.
+
+## Priority Topics
+
+### Data and Abundance Indices
+
+- Acoustic biomass in the north area with emphasis on age composition and biological sampling
+- CPUE index standardization approaches using sdmTMB, INLA, or comparable methods
+- Spatio-temporal models combining fleets and regions (e.g., tinyVAST) to integrate datasets from different sources
+- Comprehensive analysis of CPUE indices and acoustic biomass estimates, including review of S-Chile, N-Chile, and Peruvian data
+- Evaluation of sampling levels and expansion protocols across fleets and regions
+- Assessment of Peruvian data sources and vessels of opportunity
+
+### Assessment Model Development
+
+- Selectivity aspects and assumptions
+- Bycatch considerations in jack mackerel fisheries
+- Model implementation in updated software (e.g., RTMB) or alternative platforms as appropriate
+
+### Projections and Management Scenarios
+
+- Long- and short-term productivity period scenarios
+- Steepness value assumptions and sensitivity
+- Fishing mortality (F) scenarios including relative F levels and Fmsy reference points
+
+## Expected Outputs
+
+The workshop will produce four peer-reviewed working papers for presentation to SC14:
+
+1. **BM-01: Base Assessment Model** – Documentation of the baseline model, data inputs, structure, parameter estimates, diagnostics, and key findings
+
+2. **BM-02: Alternative Implementation** – Model implementation in RTMB or alternative platform with technical documentation and validation
+
+3. **BM-03: Indices of Abundance Review** – Comprehensive analysis of survey and fishery-based indices, standardization approaches, diagnostics, and recommendations
+
+4. **BM-04: Projections and Scenarios** – Analysis of recruitment dynamics, productivity regimes, reference points, and F-scenarios for management procedures
+
+## Chairing
+
+Dr Jim Ianelli, Chairperson of the Jack Mackerel Working Group
+
+## Participation
+
+The workshop welcomes scientists and technical experts from SPRFMO member states and cooperating entities with expertise in: population modeling, acoustic and trawl survey methodology, CPUE standardization, spatio-temporal modeling, fishery data analysis, selectivity estimation, and regional fisheries knowledge.
+
+## Pre-Workshop Requirements
+
+- Working paper drafts due 1 May 2026
+- Complete data documentation, model code, and supporting analyses
+- Data availability for acoustic surveys, fishery observations, and abundance indices confirmed
+- Participants review circulated materials prior to attending
+
+## Timeline
+
+| Date | Activity |
+|------|----------|
+| 1 May | Working paper submission deadline |
+| 5 May | Pre-workshop materials distributed |
+| 18–22 May | Benchmark Workshop in Lima |
+| 1 June | Final working papers due |
+
+## Registration and Financial Assistance
+
+Registration is open on the SPRFMO website. Financial support may be available for developing State scientists. Please contact the Secretariat for details.
+
+## Funding
+
+This workshop is supported by voluntary contributions from SPRFMO Members and the hosting Government of Peru.
