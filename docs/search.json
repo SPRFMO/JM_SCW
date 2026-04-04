@@ -1,0 +1,324 @@
+[
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html",
+    "href": "WorkingGroup_General/Templates/Report_Template.html",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "",
+    "text": "Date: [DATE] Time: [TIME] UTC Duration: [X] hours Attendance: [Number] participants from [Number] organizations Chair: Dr Jim Ianelli"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html#meeting-summary",
+    "href": "WorkingGroup_General/Templates/Report_Template.html#meeting-summary",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "",
+    "text": "Date: [DATE] Time: [TIME] UTC Duration: [X] hours Attendance: [Number] participants from [Number] organizations Chair: Dr Jim Ianelli"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html#participants",
+    "href": "WorkingGroup_General/Templates/Report_Template.html#participants",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "Participants",
+    "text": "Participants\n\n\n\nOrganization\nRepresentatives\n\n\n\n\n[Org 1]\n[Name(s)]\n\n\n[Org 2]\n[Name(s)]"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html#agenda-items-discussed",
+    "href": "WorkingGroup_General/Templates/Report_Template.html#agenda-items-discussed",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "Agenda Items Discussed",
+    "text": "Agenda Items Discussed\n\n1. [Topic 1]\nLead: [Person/Organization]\nKey Points: - Discussion point 1 - Discussion point 2 - Discussion point 3\nDecisions/Agreements: - Decision 1 - Decision 2\nConcerns Raised: - Concern 1 - Concern 2\n\n\n\n2. [Topic 2]\nLead: [Person/Organization]\nKey Points: - Discussion point 1 - Discussion point 2\nDecisions/Agreements: - Decision 1\nConcerns Raised: - None raised\n\n\n\n3. [Topic 3]\nKey Points: - Discussion point 1 - Discussion point 2\nDecisions/Agreements: - Decision 1"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html#status-updates",
+    "href": "WorkingGroup_General/Templates/Report_Template.html#status-updates",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "Status Updates",
+    "text": "Status Updates\n\nPaper Submissions\n\n\n\nPaper\nLead Author(s)\nStatus\nTarget Date\n\n\n\n\nBM-01 Base Model\n[Name]\n[On track/Delayed/Not started]\n[DATE]\n\n\nBM-02 RTMB Implementation\n[Name]\n[Status]\n[DATE]\n\n\nBM-03 Indices Review\n[Name]\n[Status]\n[DATE]\n\n\nBM-04 Projections & Scenarios\n[Name]\n[Status]\n[DATE]\n\n\nSupporting Paper: [Topic]\n[Name]\n[Status]\n[DATE]\n\n\n\n\n\nData Availability\n\n[Data source 1]: [Status]\n[Data source 2]: [Status]\n[Data source 3]: [Status]\n\n\n\nOther Updates\n[Brief notes on other relevant developments]"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html#action-items",
+    "href": "WorkingGroup_General/Templates/Report_Template.html#action-items",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "Action Items",
+    "text": "Action Items\n\n\n\nAction\nOwner\nDue Date\nPriority\n\n\n\n\n[Task description]\n[Person]\n[DATE]\nHigh/Medium/Low\n\n\n[Task description]\n[Person]\n[DATE]\nHigh/Medium/Low\n\n\n[Task description]\n[Person]\n[DATE]\nHigh/Medium/Low"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html#decisions-made",
+    "href": "WorkingGroup_General/Templates/Report_Template.html#decisions-made",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "Decisions Made",
+    "text": "Decisions Made\n\n[Decision 1]\n[Decision 2]\n[Decision 3]"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html#issuesblockers",
+    "href": "WorkingGroup_General/Templates/Report_Template.html#issuesblockers",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "Issues/Blockers",
+    "text": "Issues/Blockers\n\nIssue 1: [Description] → Resolution: [How it will be addressed]\nIssue 2: [Description] → Resolution:"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html#next-meeting",
+    "href": "WorkingGroup_General/Templates/Report_Template.html#next-meeting",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "Next Meeting",
+    "text": "Next Meeting\nDate: [DATE] Time: [TIME] UTC Focus: [Main topics for next meeting]"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html#materials-referenced",
+    "href": "WorkingGroup_General/Templates/Report_Template.html#materials-referenced",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "Materials Referenced",
+    "text": "Materials Referenced\n\n[Document 1]\n[Document 2]\n[Document 3]"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Report_Template.html#notes",
+    "href": "WorkingGroup_General/Templates/Report_Template.html#notes",
+    "title": "JM Working Group Preparation Meeting Report",
+    "section": "Notes",
+    "text": "Notes\n[Additional notes or context for the record]\n\nReport prepared by: [Name] Date: [DATE]\nCirculated to working group on [DATE]\nDistribution: JM Working Group members, SPRFMO Secretariat"
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "",
+    "text": "The SC13 Scientific Committee (September 2025) endorsed support for a jack mackerel assessment benchmark workshop. The SC identified high-priority topics to be addressed, including advances in acoustic sampling and age composition, alternative standardization approaches for CPUE indices, spatio-temporal modeling of fleet data, comprehensive evaluation of abundance estimates, consideration of bycatch impacts, and assessment of management procedure scenarios. This benchmark will synthesize current knowledge, integrate new data sources and methodological approaches, and provide a science-based foundation for future management decisions."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#introduction",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#introduction",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "",
+    "text": "The SC13 Scientific Committee (September 2025) endorsed support for a jack mackerel assessment benchmark workshop. The SC identified high-priority topics to be addressed, including advances in acoustic sampling and age composition, alternative standardization approaches for CPUE indices, spatio-temporal modeling of fleet data, comprehensive evaluation of abundance estimates, consideration of bycatch impacts, and assessment of management procedure scenarios. This benchmark will synthesize current knowledge, integrate new data sources and methodological approaches, and provide a science-based foundation for future management decisions."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#date-and-format",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#date-and-format",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "Date and Format",
+    "text": "Date and Format\nThe Benchmark Workshop will be held in Lima, Peru, from 18–22 May 2026. A hybrid format will accommodate both in-person and virtual participation."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#objective",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#objective",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "Objective",
+    "text": "Objective\nTo conduct a peer-reviewed benchmark assessment of jack mackerel stock status that addresses the high-priority topics identified by SC13. The workshop will develop and document a base assessment model, evaluate alternative analytical approaches, validate abundance indices, clarify key model assumptions, and generate biological reference points and management procedure scenarios for use in management strategy evaluation."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#priority-topics",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#priority-topics",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "Priority Topics",
+    "text": "Priority Topics\n\nData and Abundance Indices\n\nAcoustic biomass in the north area with emphasis on age composition and biological sampling\nCPUE index standardization approaches using sdmTMB, INLA, or comparable methods\nSpatio-temporal models combining fleets and regions (e.g., tinyVAST) to integrate datasets from different sources\nComprehensive analysis of CPUE indices and acoustic biomass estimates, including review of S-Chile, N-Chile, and Peruvian data\nEvaluation of sampling levels and expansion protocols across fleets and regions\nAssessment of Peruvian data sources and vessels of opportunity\n\n\n\nAssessment Model Development\n\nSelectivity aspects and assumptions\nBycatch considerations in jack mackerel fisheries\nModel implementation in updated software (e.g., RTMB) or alternative platforms as appropriate\n\n\n\nProjections and Management Scenarios\n\nLong- and short-term productivity period scenarios\nSteepness value assumptions and sensitivity\nFishing mortality (F) scenarios including relative F levels and Fmsy reference points"
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#expected-outputs",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#expected-outputs",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "Expected Outputs",
+    "text": "Expected Outputs\nThe workshop will produce four peer-reviewed working papers for presentation to SC14:\n\nBM-01: Base Assessment Model – Documentation of the baseline model, data inputs, structure, parameter estimates, diagnostics, and key findings\nBM-02: Alternative Implementation – Model implementation in RTMB or alternative platform with technical documentation and validation\nBM-03: Indices of Abundance Review – Comprehensive analysis of survey and fishery-based indices, standardization approaches, diagnostics, and recommendations\nBM-04: Projections and Scenarios – Analysis of recruitment dynamics, productivity regimes, reference points, and F-scenarios for management procedures"
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#chairing",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#chairing",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "Chairing",
+    "text": "Chairing\nDr Jim Ianelli, Chairperson of the Jack Mackerel Working Group"
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#participation",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#participation",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "Participation",
+    "text": "Participation\nThe workshop welcomes scientists and technical experts from SPRFMO member states and cooperating entities with expertise in: population modeling, acoustic and trawl survey methodology, CPUE standardization, spatio-temporal modeling, fishery data analysis, selectivity estimation, and regional fisheries knowledge."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#pre-workshop-requirements",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#pre-workshop-requirements",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "Pre-Workshop Requirements",
+    "text": "Pre-Workshop Requirements\n\nWorking paper drafts due 1 May 2026\nComplete data documentation, model code, and supporting analyses\nData availability for acoustic surveys, fishery observations, and abundance indices confirmed\nParticipants review circulated materials prior to attending"
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#timeline",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#timeline",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "Timeline",
+    "text": "Timeline\n\n\n\nDate\nActivity\n\n\n\n\n1 May\nWorking paper submission deadline\n\n\n5 May\nPre-workshop materials distributed\n\n\n18–22 May\nBenchmark Workshop in Lima\n\n\n1 June\nFinal working papers due"
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#registration-and-financial-assistance",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#registration-and-financial-assistance",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "Registration and Financial Assistance",
+    "text": "Registration and Financial Assistance\nRegistration is open on the SPRFMO website. Financial support may be available for developing State scientists. Please contact the Secretariat for details."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#funding",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.html#funding",
+    "title": "SCW16 JACK MACKEREL BENCHMARK WORKSHOP 2026",
+    "section": "Funding",
+    "text": "Funding\nThis workshop is supported by voluntary contributions from SPRFMO Members and the hosting Government of Peru."
+  },
+  {
+    "objectID": "WorkingGroup_General/JMWG_HCR.html",
+    "href": "WorkingGroup_General/JMWG_HCR.html",
+    "title": "Annex 12: Jack Mackerel Harvest Control Rule (Adjusted Annex K)",
+    "section": "",
+    "text": "Proposed harvest control rule for jack mackerel, as adjusted during the 2022 benchmark workshop (SCW14).\n\n\n\n\n\n\nStock status\nTAC calculation method\n\n\n\n\n\\(B_{t+1} &lt; B_{\\mathrm{lim}}\\)\nSet TAC to zero; directed jack mackerel fishing prohibited.\n\n\n\\(B_{t+1} \\le 80\\%\\) of \\(B_{\\mathrm{MSY}}\\) (or proxy)\n1) Compute trial catch (\\(C_{\\mathrm{trial}}\\)) at estimated \\(F_t\\) or \\(F_{\\mathrm{MSY}}\\) (whichever is smaller). If \\(C_{\\mathrm{trial}} &lt; C_{\\mathrm{replacement}}\\), set catch at or below \\(C_{\\mathrm{trial}}\\) (the stock will increase). Else if \\(C_{\\mathrm{trial}} &gt; C_{\\mathrm{replacement}}\\), set catch at or below \\(C_{\\mathrm{replacement}}\\) (the stock remains stable).\n\n\n\\(B_{t+1} &gt; 80\\%\\) of \\(B_{\\mathrm{MSY}}\\) (or proxy) and \\(B_{t+1} \\le B_{\\mathrm{MSY}}\\) (or proxy)\n2) Compute trial catch (\\(C_{\\mathrm{trial}}\\)) at estimated \\(F_{\\mathrm{MSY}}\\) (or proxy). If \\(C_{\\mathrm{trial}} &lt; C_{\\mathrm{replacement}}\\), set catch at or below \\(C_{\\mathrm{trial}}\\). Else if \\(C_{\\mathrm{trial}} &gt; C_{\\mathrm{replacement}}\\), use method 1). The TAC will not be allowed to vary by more than 15% between years.\n\n\n\\(B_{t+1} &gt; B_{\\mathrm{MSY}}\\) (or proxy)\n3) Set catch at or below value based on \\(F_{\\mathrm{MSY}}\\). The TAC will not be allowed to vary by more than 15% between years.\nNote that all instances of \\(B\\) refer to spawning stock biomass and not total biomass. \\(B_t\\) is the estimated spawning stock biomass in the current year, and \\(C_{\\mathrm{replacement}}\\) is the catch in a future year that would keep spawning stock biomass the same. For example, if the catch in 2022 resulted in \\(B_{2022}\\) being equal to subsequent \\(B_{2023}\\), then that catch is defined as the replacement yield."
+  },
+  {
+    "objectID": "WorkingGroup_General/JMWG_HCR.html#explanation-from-sprfmo-scw14-report---jm-benchmark",
+    "href": "WorkingGroup_General/JMWG_HCR.html#explanation-from-sprfmo-scw14-report---jm-benchmark",
+    "title": "Annex 12: Jack Mackerel Harvest Control Rule (Adjusted Annex K)",
+    "section": "Explanation [from SPRFMO SCW14-Report - JM Benchmark]",
+    "text": "Explanation [from SPRFMO SCW14-Report - JM Benchmark]\nSince 2014, the Commission has used biological reference points as specified in Annex K of COMM02-Report. At the 2nd Scientific Committee meeting in 2014, Annex K was adjusted to include a rule to create more stability in total allowable catches (TACs); this subsequently became known as “adjusted Annex K”. In 2022, SCW14 reviewed these biological reference points and introduced a limit reference point (\\(B_{\\mathrm{lim}}\\), where \\(B\\) refers to spawning biomass). The proposed 2022 harvest control rule (HCR; based on Annex K of the COMM02-Report, the “adjusted Annex K” HCR defined in the SC2 Report, and discussions at SCW14) is thus as follows:\n\nIf the biomass in the coming year is estimated to be below \\(B_{\\mathrm{lim}}\\), then the TAC is set to zero and directed fishing for jack mackerel is prohibited. \\(B_{\\mathrm{lim}}\\) is to be computed from the ratio \\(Y_{\\mathrm{lim}} = \\min(B_t / B_{0,j})\\); that is, the lowest ratio of historical spawning biomass relative to unfished. So, for the 2022 stock assessment, \\(B_{\\mathrm{lim}} = Y_{\\mathrm{lim}} B_{0,2023}\\).\nIf \\(B\\) is below 80% \\(B_{\\mathrm{MSY}}\\) (or a proxy), the trial catch for next year would be based on the minimum of current \\(F\\) or \\(F_{\\mathrm{MSY}}\\), which would mean that in theory \\(B\\) would not go down. If the trial catch is greater than the replacement yield (i.e., the catch level that would result in the same \\(B\\) for the subsequent year), then the TAC would be set at the replacement yield. This would mean that at a minimum the biomass would remain stable and would not decrease.\nIf \\(B\\) is above 80% \\(B_{\\mathrm{MSY}}\\) (or a proxy), the trial catch for the next year would be based on the estimated \\(F_{\\mathrm{MSY}}\\). If the trial catch is less than the replacement yield, the TAC will be set at or below the trial catch. If the trial catch is above the replacement yield, the method outlined in the previous bullet point should be used. The TAC will not be allowed to vary by more than 15% between years.\nIf \\(B\\) is above \\(B_{\\mathrm{MSY}}\\) (or a proxy), then the TAC would be set based on \\(F_{\\mathrm{MSY}}\\). The TAC will not be allowed to vary by more than 15% between years.\n\nThe workshop proposed setting \\(B_{\\mathrm{lim}}\\) as a function of the ratio \\(Y_{\\mathrm{lim}}\\), which is based on unfished biomass estimates. Here, unfished biomass is defined as the estimated spawning biomass that would have occurred had there been no fishing. That is, it is the biomass based on the estimated recruitment adjusted by the stock-recruit relationship under no fishing."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "JM SCW Home",
+    "section": "",
+    "text": "Welcome to the Jack Mackerel Scientific Committee Workspace."
+  },
+  {
+    "objectID": "index.html#main-documents",
+    "href": "index.html#main-documents",
+    "title": "JM SCW Home",
+    "section": "Main Documents",
+    "text": "Main Documents\n\nJMWG Terms of Reference\nJMWG Harvest Control Rule\nJMWG Benchmark Workshop Terms of Reference"
+  },
+  {
+    "objectID": "index.html#templates",
+    "href": "index.html#templates",
+    "title": "JM SCW Home",
+    "section": "Templates",
+    "text": "Templates\n\nAgenda Template\nReport Template"
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html",
+    "title": "Jack Mackerel Working Group",
+    "section": "",
+    "text": "The Jack Mackerel Working Group (JMWG) operates under the Scientific Committee (SC) of the South Pacific Regional Fisheries Management Organisation (SPRFMO). Its purpose is to provide scientific advice, analyses, and recommendations on the status and management of jack mackerel (Trachurus murphyi) fisheries in the SPRFMO Convention Area, and to support the SC in fulfilling its mandate to the Commission.\nThe transition from interim science arrangements to the Commission’s formal SC was drafted in 2006. The JMWG within the SC has been tasked with research and assessment activities related to jack mackerel fisheries (Figure 1)."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#purpose",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#purpose",
+    "title": "Jack Mackerel Working Group",
+    "section": "",
+    "text": "The Jack Mackerel Working Group (JMWG) operates under the Scientific Committee (SC) of the South Pacific Regional Fisheries Management Organisation (SPRFMO). Its purpose is to provide scientific advice, analyses, and recommendations on the status and management of jack mackerel (Trachurus murphyi) fisheries in the SPRFMO Convention Area, and to support the SC in fulfilling its mandate to the Commission.\nThe transition from interim science arrangements to the Commission’s formal SC was drafted in 2006. The JMWG within the SC has been tasked with research and assessment activities related to jack mackerel fisheries (Figure 1)."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#objectives",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#objectives",
+    "title": "Jack Mackerel Working Group",
+    "section": "2 Objectives",
+    "text": "2 Objectives\nThe JMWG will:\n\nReview and analyse data on jack mackerel, including catch, effort, biological, and environmental information.\nOversee and refine the stock assessment framework for jack mackerel, ensuring it reflects best scientific practice.\nProvide scientific input for the development, evaluation, and implementation of harvest strategies, including management strategy evaluation (MSE).\nDevelop, review, and recommend biological reference points and limit and target levels for sustainable management of jack mackerel.\nIdentify research priorities, knowledge gaps, and data needs relevant to the stock.\nFacilitate coordination among Members, CNCPs, and observers in contributing data, analyses, and expertise.\nReport findings, analyses, and recommendations to the Scientific Committee in a timely manner.\nEvaluate related species (e.g., chub mackerel, Scomber japonicus) commonly occurring as incidental catch in directed jack mackerel fisheries."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#membership",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#membership",
+    "title": "Jack Mackerel Working Group",
+    "section": "3 Membership",
+    "text": "3 Membership\n\nParticipation in the JMWG is open to all Members, CNCPs, and observers of SPRFMO with an interest in jack mackerel science and management.\nEach Member or CNCP may nominate delegates and experts to participate.\nThe JMWG may invite external experts to contribute, subject to SC approval."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#leadership",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#leadership",
+    "title": "Jack Mackerel Working Group",
+    "section": "4 Leadership",
+    "text": "4 Leadership\n\nThe JMWG shall elect a Chairperson from among its participants in accordance with the SPRFMO Rules of Procedure.\nThe Chairperson will serve for a term of two years, renewable once, and will be responsible for guiding JMWG work and liaising with the SC Chairperson and Secretariat.\nThe Chairperson should be familiar with stock assessment and data collection practices."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#working-arrangements",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#working-arrangements",
+    "title": "Jack Mackerel Working Group",
+    "section": "5 Working Arrangements",
+    "text": "5 Working Arrangements\n\nThe JMWG will conduct its work through intersessional correspondence and collaboration (e.g., Microsoft Teams and email), web meetings, dedicated workshops and technical meetings, and sessions held immediately prior to or during the annual SC meeting.\nThe Secretariat will provide technical and administrative support, including document circulation, meeting logistics, and record-keeping.\nAll documents and analyses will be prepared in line with SC and Commission protocols, including data confidentiality and standards (e.g., CMM 02)."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#outputs",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#outputs",
+    "title": "Jack Mackerel Working Group",
+    "section": "6 Outputs",
+    "text": "6 Outputs\nThe JMWG shall produce:\n\nAnnual or periodic stock assessment reports for jack mackerel.\nRecommendations on harvest strategies, reference points, and management measures.\nTechnical papers and working documents on data collection, modelling approaches, and ecosystem considerations.\nA summary of activities, findings, and recommendations for inclusion in the SC annual report to the Commission."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#review",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#review",
+    "title": "Jack Mackerel Working Group",
+    "section": "7 Review",
+    "text": "7 Review\nThese Terms of Reference will be reviewed by the SC every three years, or as required, to ensure they remain fit for purpose and aligned with the evolving needs of the Commission."
+  },
+  {
+    "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#historical-organigram",
+    "href": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html#historical-organigram",
+    "title": "Jack Mackerel Working Group",
+    "section": "8 Historical Organigram",
+    "text": "8 Historical Organigram\n\n\n\n\n\n\nFigure 1: 2006 organigram for Science Working Group, including the JM Working Group."
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Agenda_Template.html",
+    "href": "WorkingGroup_General/Templates/Agenda_Template.html",
+    "title": "JM Working Group Preparation Meeting Agenda",
+    "section": "",
+    "text": "Item\nDetails\n\n\n\n\nDate & Time\n[DATE], [TIME] UTC\n\n\nDuration\n[X] hours\n\n\nPlatform\nMicrosoft Teams\n\n\nChair\nDr Jim Ianelli\n\n\nParticipants\n[List of expected participants/organizations]"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Agenda_Template.html#meeting-information",
+    "href": "WorkingGroup_General/Templates/Agenda_Template.html#meeting-information",
+    "title": "JM Working Group Preparation Meeting Agenda",
+    "section": "",
+    "text": "Item\nDetails\n\n\n\n\nDate & Time\n[DATE], [TIME] UTC\n\n\nDuration\n[X] hours\n\n\nPlatform\nMicrosoft Teams\n\n\nChair\nDr Jim Ianelli\n\n\nParticipants\n[List of expected participants/organizations]"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Agenda_Template.html#purpose",
+    "href": "WorkingGroup_General/Templates/Agenda_Template.html#purpose",
+    "title": "JM Working Group Preparation Meeting Agenda",
+    "section": "Purpose",
+    "text": "Purpose\n[Brief 1-2 sentence statement of meeting objectives]"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Agenda_Template.html#agenda-items",
+    "href": "WorkingGroup_General/Templates/Agenda_Template.html#agenda-items",
+    "title": "JM Working Group Preparation Meeting Agenda",
+    "section": "Agenda Items",
+    "text": "Agenda Items\n\n1. Opening Remarks (5 min)\n\nWelcome and introductions\nMeeting objectives\n\n\n\n2. [Topic 1 Title] (XX min)\nLead: [Person/Organization]\nDiscussion Points: - Point 1 - Point 2 - Point 3"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Agenda_Template.html#expected-outcomesdecisions",
+    "href": "WorkingGroup_General/Templates/Agenda_Template.html#expected-outcomesdecisions",
+    "title": "JM Working Group Preparation Meeting Agenda",
+    "section": "Expected Outcomes/Decisions:",
+    "text": "Expected Outcomes/Decisions:\n\n3. [Topic 2 Title] (XX min)\nLead: [Person/Organization]\nDiscussion Points: - Point 1 - Point 2"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Agenda_Template.html#expected-outcomesdecisions-1",
+    "href": "WorkingGroup_General/Templates/Agenda_Template.html#expected-outcomesdecisions-1",
+    "title": "JM Working Group Preparation Meeting Agenda",
+    "section": "Expected Outcomes/Decisions:",
+    "text": "Expected Outcomes/Decisions:\n\n4. [Topic 3 Title] (XX min)\nLead: [Person/Organization]\nDiscussion Points: - Point 1 - Point 2"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Agenda_Template.html#expected-outcomesdecisions-2",
+    "href": "WorkingGroup_General/Templates/Agenda_Template.html#expected-outcomesdecisions-2",
+    "title": "JM Working Group Preparation Meeting Agenda",
+    "section": "Expected Outcomes/Decisions:",
+    "text": "Expected Outcomes/Decisions:\n\n5. Status Updates (XX min)\nBrief updates on: - Paper submission progress - Data availability - Other key issues\n\n\n6. Action Items & Next Steps (5 min)\nReview of: - Deliverables and deadlines - Next meeting date/time - Preparation tasks"
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Agenda_Template.html#pre-meeting-materials",
+    "href": "WorkingGroup_General/Templates/Agenda_Template.html#pre-meeting-materials",
+    "title": "JM Working Group Preparation Meeting Agenda",
+    "section": "Pre-Meeting Materials",
+    "text": "Pre-Meeting Materials\nThe following documents have been circulated in advance:\n\n[Document 1]\n[Document 2]\n[Document 3]\n\nPlease review prior to the meeting."
+  },
+  {
+    "objectID": "WorkingGroup_General/Templates/Agenda_Template.html#contact-information",
+    "href": "WorkingGroup_General/Templates/Agenda_Template.html#contact-information",
+    "title": "JM Working Group Preparation Meeting Agenda",
+    "section": "Contact Information",
+    "text": "Contact Information\nFor questions or agenda items, contact Dr Jim Ianelli at [email]\n\nThis agenda was prepared [DATE]. Updates or changes will be communicated via email."
+  }
+]

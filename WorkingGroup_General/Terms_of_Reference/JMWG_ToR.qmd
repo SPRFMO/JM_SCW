@@ -1,0 +1,68 @@
+---
+title: "Jack Mackerel Working Group"
+subtitle: "Terms of Reference adopted at SC13"
+format:
+  html:
+    toc: true
+    number-sections: true
+  docx:
+    toc: true
+    number-sections: true
+  pdf:
+    toc: true
+    number-sections: true
+---
+
+## Purpose
+
+The Jack Mackerel Working Group (JMWG) operates under the Scientific Committee (SC) of the South Pacific Regional Fisheries Management Organisation (SPRFMO). Its purpose is to provide scientific advice, analyses, and recommendations on the status and management of jack mackerel (`Trachurus murphyi`) fisheries in the SPRFMO Convention Area, and to support the SC in fulfilling its mandate to the Commission.
+
+The transition from interim science arrangements to the Commission's formal SC was drafted in 2006. The JMWG within the SC has been tasked with research and assessment activities related to jack mackerel fisheries (@fig-jmwg-organigram).
+
+## Objectives
+
+The JMWG will:
+
+1. Review and analyse data on jack mackerel, including catch, effort, biological, and environmental information.
+2. Oversee and refine the stock assessment framework for jack mackerel, ensuring it reflects best scientific practice.
+3. Provide scientific input for the development, evaluation, and implementation of harvest strategies, including management strategy evaluation (MSE).
+4. Develop, review, and recommend biological reference points and limit and target levels for sustainable management of jack mackerel.
+5. Identify research priorities, knowledge gaps, and data needs relevant to the stock.
+6. Facilitate coordination among Members, CNCPs, and observers in contributing data, analyses, and expertise.
+7. Report findings, analyses, and recommendations to the Scientific Committee in a timely manner.
+8. Evaluate related species (e.g., chub mackerel, `Scomber japonicus`) commonly occurring as incidental catch in directed jack mackerel fisheries.
+
+## Membership
+
+- Participation in the JMWG is open to all Members, CNCPs, and observers of SPRFMO with an interest in jack mackerel science and management.
+- Each Member or CNCP may nominate delegates and experts to participate.
+- The JMWG may invite external experts to contribute, subject to SC approval.
+
+## Leadership
+
+- The JMWG shall elect a Chairperson from among its participants in accordance with the SPRFMO Rules of Procedure.
+- The Chairperson will serve for a term of two years, renewable once, and will be responsible for guiding JMWG work and liaising with the SC Chairperson and Secretariat.
+- The Chairperson should be familiar with stock assessment and data collection practices.
+
+## Working Arrangements
+
+1. The JMWG will conduct its work through intersessional correspondence and collaboration (e.g., Microsoft Teams and email), web meetings, dedicated workshops and technical meetings, and sessions held immediately prior to or during the annual SC meeting.
+2. The Secretariat will provide technical and administrative support, including document circulation, meeting logistics, and record-keeping.
+3. All documents and analyses will be prepared in line with SC and Commission protocols, including data confidentiality and standards (e.g., CMM 02).
+
+## Outputs
+
+The JMWG shall produce:
+
+- Annual or periodic stock assessment reports for jack mackerel.
+- Recommendations on harvest strategies, reference points, and management measures.
+- Technical papers and working documents on data collection, modelling approaches, and ecosystem considerations.
+- A summary of activities, findings, and recommendations for inclusion in the SC annual report to the Commission.
+
+## Review
+
+These Terms of Reference will be reviewed by the SC every three years, or as required, to ensure they remain fit for purpose and aligned with the evolving needs of the Commission.
+
+## Historical Organigram
+
+![2006 organigram for Science Working Group, including the JM Working Group.](assets/jmwg_structure_2006.png){#fig-jmwg-organigram fig-align="center" width="95%"}
