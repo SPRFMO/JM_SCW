@@ -10,6 +10,7 @@ Welcome to the Jack Mackerel Scientific Committee Workspace.
 
 ## Main Documents
 
+- [Submission Tracking Dashboard](Dashboard/submission_tracking_dashboard.qmd)
 - [JMWG Terms of Reference](WorkingGroup_General/Terms_of_Reference/JMWG_ToR.qmd)
 - [JMWG Harvest Control Rule](WorkingGroup_General/JMWG_HCR.qmd)
 - [JMWG Benchmark Workshop Terms of Reference](WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.qmd)

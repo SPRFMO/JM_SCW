@@ -5,6 +5,7 @@ project:
     - annex/**
   render:
     - index.qmd
+    - Dashboard/submission_tracking_dashboard.qmd
     - WorkingGroup_General/JMWG_HCR.qmd
     - WorkingGroup_General/Terms_of_Reference/JMWG_ToR.qmd
     - WorkingGroup_General/Terms_of_Reference/JMWG_Benchmark_ToR.qmd
@@ -17,6 +18,8 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - href: Dashboard/submission_tracking_dashboard.qmd
+        text: Dashboard
       - href: WorkingGroup_General/Terms_of_Reference/JMWG_ToR.qmd
         text: JMWG ToR
       - href: WorkingGroup_General/JMWG_HCR.qmd
