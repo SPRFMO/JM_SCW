@@ -1,5 +1,8 @@
 ---
 title: "JM Benchmark Workshop 2026 - Paper Submission Tracking"
+params:
+  submissions_csv_url: ""
+  submissions_form_url: ""
 format:
   html:
     theme: cosmo
@@ -13,8 +16,8 @@ library(tidyverse)
 library(knitr)
 library(kableExtra)
 
-# Paper tracking data
-papers <- tibble::tribble(
+# Built-in fallback data (used when no Google Sheet URL is configured)
+default_papers <- tibble::tribble(
   ~PaperID, ~Title, ~LeadAuthor, ~Contributors, ~Status, ~Submitted, ~DueDate, ~TargetRevision, ~Notes,
   "BM-01", "Base Assessment Model", "[Lead Name]", "[Co-authors]", "In Preparation", "Not yet", "2026-05-01", "2026-05-05", "Framework and baseline model",
   "BM-02", "RTMB Implementation", "[Lead Name]", "[Co-authors]", "Not Started", "Not yet", "2026-05-01", "2026-05-05", "Alternative platform implementation",
@@ -22,25 +25,126 @@ papers <- tibble::tribble(
   "BM-04", "Projections & Scenarios", "[Lead Name]", "[Co-authors]", "In Preparation", "Not yet", "2026-05-01", "2026-05-05", "Recruitment dynamics, productivity, F-scenarios"
 )
 
-# Supporting papers
-supporting <- tibble::tribble(
-  ~PaperID, ~Title, ~LeadAuthor, ~Contributors, ~Status, ~Submitted, ~DueDate, ~Notes,
-  "SUP-01", "[Topic]", "[Lead Name]", "[Co-authors]", "Proposed", "Not yet", "2026-05-01", "[Description]",
-  "SUP-02", "[Topic]", "[Lead Name]", "[Co-authors]", "Proposed", "Not yet", "2026-05-01", "[Description]"
+default_supporting <- tibble::tribble(
+  ~PaperID, ~Title, ~LeadAuthor, ~Contributors, ~Status, ~Submitted, ~DueDate, ~TargetRevision, ~Notes,
+  "SUP-01", "[Topic]", "[Lead Name]", "[Co-authors]", "Proposed", "Not yet", "2026-05-01", "", "[Description]",
+  "SUP-02", "[Topic]", "[Lead Name]", "[Co-authors]", "Proposed", "Not yet", "2026-05-01", "", "[Description]"
+)
+
+normalize_names <- function(x) {
+  x |>
+    stringr::str_trim() |>
+    stringr::str_to_lower() |>
+    stringr::str_replace_all("[^a-z0-9]+", "_") |>
+    stringr::str_replace_all("_+", "_") |>
+    stringr::str_replace_all("^_|_$", "")
+}
+
+coalesce_col <- function(df, candidates, default = "") {
+  candidates <- intersect(candidates, names(df))
+  if (length(candidates) == 0) {
+    return(rep(default, nrow(df)))
+  }
+  out <- df[[candidates[1]]]
+  if (length(candidates) > 1) {
+    for (nm in candidates[-1]) {
+      out <- dplyr::coalesce(out, df[[nm]])
+    }
+  }
+  out
+}
+
+build_submission_tables <- function(raw_df) {
+  df <- raw_df
+  names(df) <- normalize_names(names(df))
+
+  clean <- tibble(
+    PaperID = as.character(coalesce_col(df, c("paperid", "paper_id", "id"), "")),
+    Type = as.character(coalesce_col(df, c("type", "paper_type", "category"), "core")),
+    Title = as.character(coalesce_col(df, c("title", "paper_title"), "")),
+    LeadAuthor = as.character(coalesce_col(df, c("leadauthor", "lead_author", "lead"), "")),
+    Contributors = as.character(coalesce_col(df, c("contributors", "co_authors", "coauthors"), "")),
+    Status = as.character(coalesce_col(df, c("status", "submission_status"), "Not Started")),
+    Submitted = as.character(coalesce_col(df, c("submitted", "submission_date", "date_submitted"), "Not yet")),
+    DueDate = as.character(coalesce_col(df, c("duedate", "due_date"), "")),
+    TargetRevision = as.character(coalesce_col(df, c("targetrevision", "target_revision", "revision_date"), "")),
+    Notes = as.character(coalesce_col(df, c("notes", "comments", "description"), ""))
+  ) |>
+    mutate(
+      Type = stringr::str_to_lower(stringr::str_trim(Type)),
+      Type = dplyr::case_when(
+        Type %in% c("support", "supporting", "sup") ~ "supporting",
+        TRUE ~ "core"
+      ),
+      Status = dplyr::if_else(Status == "", "Not Started", Status),
+      PaperID = dplyr::if_else(PaperID == "", paste0("ROW-", dplyr::row_number()), PaperID)
+    )
+
+  list(
+    papers = clean |> filter(Type == "core"),
+    supporting = clean |> filter(Type == "supporting")
+  )
+}
+
+submissions_csv_url <- trimws(params$submissions_csv_url)
+if (submissions_csv_url == "") {
+  submissions_csv_url <- trimws(Sys.getenv("JMWG_SUBMISSIONS_CSV_URL", ""))
+}
+
+submissions_form_url <- trimws(params$submissions_form_url)
+if (submissions_form_url == "") {
+  submissions_form_url <- trimws(Sys.getenv("JMWG_SUBMISSIONS_FORM_URL", ""))
+}
+
+source_note <- "Using built-in sample data (set a Google Sheet CSV URL to enable live submissions)."
+papers <- default_papers
+supporting <- default_supporting
+
+if (submissions_csv_url != "") {
+  imported <- tryCatch(
+    readr::read_csv(submissions_csv_url, show_col_types = FALSE, progress = FALSE),
+    error = function(e) NULL
+  )
+
+  if (!is.null(imported) && nrow(imported) > 0) {
+    built <- build_submission_tables(imported)
+    if (nrow(built$papers) > 0) {
+      papers <- built$papers
+    }
+    if (nrow(built$supporting) > 0) {
+      supporting <- built$supporting
+    }
+    source_note <- paste0("Data source: Google Sheet CSV (", submissions_csv_url, ")")
+  } else {
+    source_note <- paste0("Google Sheet CSV could not be read: ", submissions_csv_url, ". Showing fallback sample data.")
+  }
+}
+
+status_colors <- dplyr::case_when(
+  papers$Status == "Submitted" ~ "#d4edda",
+  papers$Status == "In Preparation" ~ "#fff3cd",
+  papers$Status == "Not Started" ~ "#f8d7da",
+  TRUE ~ "white"
 )
 ```
 
 ## Dashboard Overview
 
-This dashboard tracks the status of working papers for the **SCW16 Jack Mackerel Benchmark Workshop** held in **Lima, Peru, May 18–22, 2026**.
+This dashboard tracks the status of working papers for the **SCW16 Jack Mackerel Benchmark Workshop** held in **Lima, Peru, May 18-22, 2026**.
 
-**Key Dates:**
-- **Papers Due:** May 1, 2026
-- **Pre-Workshop Review Materials:** May 5, 2026
-- **Workshop:** May 18–22, 2026
-- **Final Papers Due:** June 1, 2026
+`r source_note`
 
----
+## Submit or Update a Paper
+
+```{r}
+if (nzchar(submissions_form_url)) {
+  cat(sprintf("[Open submission form](%s)", submissions_form_url))
+} else {
+  cat("Submission form URL not configured yet. Set `params.submissions_form_url` (or env var `JMWG_SUBMISSIONS_FORM_URL`).")
+}
+```
+
+**Expected Google Sheet columns:** `PaperID`, `Type` (`core`/`supporting`), `Title`, `LeadAuthor`, `Contributors`, `Status`, `Submitted`, `DueDate`, `TargetRevision`, `Notes`.
 
 ## Core Working Papers
 
@@ -57,40 +161,26 @@ papers %>%
     full_width = TRUE
   ) %>%
   column_spec(1, bold = TRUE, width = "10%") %>%
-  column_spec(4, background = case_when(
-    papers$Status == "Submitted" ~ "#d4edda",
-    papers$Status == "In Preparation" ~ "#fff3cd",
-    papers$Status == "Not Started" ~ "#f8d7da",
-    TRUE ~ "white"
-  ))
+  column_spec(4, background = status_colors)
 ```
 
 **Status Legend:**
-- 🟢 Submitted (green)
-- 🟡 In Preparation (yellow)
-- 🔴 Not Started (red)
+- Submitted (green)
+- In Preparation (yellow)
+- Not Started (red)
 
----
-
-## Paper Status by Timeline
+## Paper Status Summary
 
 ```{r}
-timeline_data <- papers %>%
-  select(PaperID, Status) %>%
-  group_by(Status) %>%
-  summarise(Count = n(), .groups = "drop")
-
-timeline_data %>%
+papers %>%
+  count(Status, name = "Count") %>%
+  arrange(desc(Count), Status) %>%
   kable(
     col.names = c("Status", "Number of Papers"),
     align = "c"
   ) %>%
   kable_styling(bootstrap_options = c("striped", "hover"))
 ```
-
-**Next Milestone:** Papers due **May 1, 2026**
-
----
 
 ## Supporting Papers
 
@@ -108,115 +198,14 @@ supporting %>%
   column_spec(1, bold = TRUE, width = "10%")
 ```
 
----
+## Key Dates
 
-## Paper Details
+- Papers due: **May 1, 2026**
+- Pre-workshop review materials: **May 5, 2026**
+- Workshop: **May 18-22, 2026**
+- Final papers due: **June 1, 2026**
 
-### BM-01: Base Assessment Model
+## Notes
 
-**Lead Author:** [Name]
-**Contributors:** [Names]
-**Status:** [Current status]
-**Due Date:** May 1, 2026
-
-**Scope:**
-- Data compilation and reconciliation
-- Assessment model structure and implementation
-- Parameter estimates and diagnostic results
-- Key findings and implications
-
-**Recent Updates:**
-- [Update 1]
-- [Update 2]
-
----
-
-### BM-02: RTMB Implementation
-
-**Lead Author:** [Name]
-**Contributors:** [Names]
-**Status:** [Current status]
-**Due Date:** May 1, 2026
-
-**Scope:**
-- Model implementation in RTMB
-- Technical documentation
-- Validation against base model
-- Computational efficiency assessment
-
-**Recent Updates:**
-- [Update 1]
-- [Update 2]
-
----
-
-### BM-03: Indices of Abundance Review
-
-**Lead Author:** [Name]
-**Contributors:** [Names]
-**Status:** [Current status]
-**Due Date:** May 1, 2026
-
-**Scope:**
-- CPUE standardization (sdmTMB, INLA approaches)
-- Acoustic biomass estimates (north area, age composition)
-- Index diagnostics and weighting recommendations
-- Spatio-temporal fleet integration
-
-**Recent Updates:**
-- [Update 1]
-- [Update 2]
-
----
-
-### BM-04: Projections & Scenarios
-
-**Lead Author:** [Name]
-**Contributors:** [Names]
-**Status:** [Current status]
-**Due Date:** May 1, 2026
-
-**Scope:**
-- Recruitment dynamics and productivity regimes
-- Steepness value scenarios
-- Fishing mortality (F) scenarios
-- Reference points and management implications
-
-**Recent Updates:**
-- [Update 1]
-- [Update 2]
-
----
-
-## Data Availability Status
-
-| Data Source | Status | Contact | Notes |
-|-------------|--------|---------|-------|
-| North Chile Acoustic | [Available/Pending] | [Contact] | Age composition status |
-| South Chile CPUE | [Available/Pending] | [Contact] | Standardization approach |
-| Peru Fishery Data | [Available/Pending] | [Contact] | Vessels of opportunity |
-| Observer Data | [Available/Pending] | [Contact] | Self-sampling integration |
-
----
-
-## Key Contacts
-
-| Role | Name | Email | Organization |
-|------|------|-------|--------------|
-| Chair | Dr Jim Ianelli | [email] | NOAA AFSC |
-| [Role] | [Name] | [email] | [Org] |
-| [Role] | [Name] | [email] | [Org] |
-
----
-
-## Important Notes
-
-- **Communication:** All updates to this dashboard should be communicated to the JM Working Group
-- **Revision Protocol:** Papers can be revised up to May 5, 2026 (pre-workshop circulation)
-- **GitHub:** All final papers should be submitted to the `github.com/SPRFMO/JM_SCW_prep` repository
-- **Questions:** Contact Dr Jim Ianelli for any issues or delays
-
----
-
-*Dashboard Last Updated: [DATE]*
-*Next Update: [DATE]*
+- Updates in the linked Google Form flow into the Google Sheet and are pulled into this dashboard.
+- If the Sheet URL is unavailable, the dashboard automatically shows fallback sample rows.

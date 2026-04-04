@@ -207,21 +207,28 @@
     "href": "Dashboard/submission_tracking_dashboard.html#dashboard-overview",
     "title": "JM Benchmark Workshop 2026 - Paper Submission Tracking",
     "section": "Dashboard Overview",
-    "text": "Dashboard Overview\nThis dashboard tracks the status of working papers for the SCW16 Jack Mackerel Benchmark Workshop held in Lima, Peru, May 18–22, 2026.\nKey Dates: - Papers Due: May 1, 2026 - Pre-Workshop Review Materials: May 5, 2026 - Workshop: May 18–22, 2026 - Final Papers Due: June 1, 2026"
+    "text": "Dashboard Overview\nThis dashboard tracks the status of working papers for the SCW16 Jack Mackerel Benchmark Workshop held in Lima, Peru, May 18-22, 2026.\nUsing built-in sample data (set a Google Sheet CSV URL to enable live submissions)."
+  },
+  {
+    "objectID": "Dashboard/submission_tracking_dashboard.html#submit-or-update-a-paper",
+    "href": "Dashboard/submission_tracking_dashboard.html#submit-or-update-a-paper",
+    "title": "JM Benchmark Workshop 2026 - Paper Submission Tracking",
+    "section": "Submit or Update a Paper",
+    "text": "Submit or Update a Paper\n\n\nSubmission form URL not configured yet. Set `params.submissions_form_url` (or env var `JMWG_SUBMISSIONS_FORM_URL`).\n\n\nExpected Google Sheet columns: PaperID, Type (core/supporting), Title, LeadAuthor, Contributors, Status, Submitted, DueDate, TargetRevision, Notes."
   },
   {
     "objectID": "Dashboard/submission_tracking_dashboard.html#core-working-papers",
     "href": "Dashboard/submission_tracking_dashboard.html#core-working-papers",
     "title": "JM Benchmark Workshop 2026 - Paper Submission Tracking",
     "section": "Core Working Papers",
-    "text": "Core Working Papers\n\n\n\n\n\nPaper ID\nTitle\nLead Author\nStatus\nSubmission Date\nNotes\n\n\n\n\nBM-01\nBase Assessment Model\n[Lead Name]\nIn Preparation\nNot yet\nFramework and baseline model\n\n\nBM-02\nRTMB Implementation\n[Lead Name]\nNot Started\nNot yet\nAlternative platform implementation\n\n\nBM-03\nIndices of Abundance Review\n[Lead Name]\nIn Preparation\nNot yet\nCPUE and acoustic surveys\n\n\nBM-04\nProjections & Scenarios\n[Lead Name]\nIn Preparation\nNot yet\nRecruitment dynamics, productivity, F-scenarios\n\n\n\n\n\nStatus Legend: - 🟢 Submitted (green) - 🟡 In Preparation (yellow) - 🔴 Not Started (red)"
+    "text": "Core Working Papers\n\n\n\n\n\nPaper ID\nTitle\nLead Author\nStatus\nSubmission Date\nNotes\n\n\n\n\nBM-01\nBase Assessment Model\n[Lead Name]\nIn Preparation\nNot yet\nFramework and baseline model\n\n\nBM-02\nRTMB Implementation\n[Lead Name]\nNot Started\nNot yet\nAlternative platform implementation\n\n\nBM-03\nIndices of Abundance Review\n[Lead Name]\nIn Preparation\nNot yet\nCPUE and acoustic surveys\n\n\nBM-04\nProjections & Scenarios\n[Lead Name]\nIn Preparation\nNot yet\nRecruitment dynamics, productivity, F-scenarios\n\n\n\n\n\nStatus Legend: - Submitted (green) - In Preparation (yellow) - Not Started (red)"
   },
   {
-    "objectID": "Dashboard/submission_tracking_dashboard.html#paper-status-by-timeline",
-    "href": "Dashboard/submission_tracking_dashboard.html#paper-status-by-timeline",
+    "objectID": "Dashboard/submission_tracking_dashboard.html#paper-status-summary",
+    "href": "Dashboard/submission_tracking_dashboard.html#paper-status-summary",
     "title": "JM Benchmark Workshop 2026 - Paper Submission Tracking",
-    "section": "Paper Status by Timeline",
-    "text": "Paper Status by Timeline\n\n\n\n\n\nStatus\nNumber of Papers\n\n\n\n\nIn Preparation\n3\n\n\nNot Started\n1\n\n\n\n\n\nNext Milestone: Papers due May 1, 2026"
+    "section": "Paper Status Summary",
+    "text": "Paper Status Summary\n\n\n\n\n\nStatus\nNumber of Papers\n\n\n\n\nIn Preparation\n3\n\n\nNot Started\n1"
   },
   {
     "objectID": "Dashboard/submission_tracking_dashboard.html#supporting-papers",
@@ -231,32 +238,18 @@
     "text": "Supporting Papers\n\n\n\n\n\nPaper ID\nTitle\nLead Author\nStatus\nNotes\n\n\n\n\nSUP-01\n[Topic]\n[Lead Name]\nProposed\n[Description]\n\n\nSUP-02\n[Topic]\n[Lead Name]\nProposed\n[Description]"
   },
   {
-    "objectID": "Dashboard/submission_tracking_dashboard.html#paper-details",
-    "href": "Dashboard/submission_tracking_dashboard.html#paper-details",
+    "objectID": "Dashboard/submission_tracking_dashboard.html#key-dates",
+    "href": "Dashboard/submission_tracking_dashboard.html#key-dates",
     "title": "JM Benchmark Workshop 2026 - Paper Submission Tracking",
-    "section": "Paper Details",
-    "text": "Paper Details\n\nBM-01: Base Assessment Model\nLead Author: [Name] Contributors: [Names] Status: [Current status] Due Date: May 1, 2026\nScope: - Data compilation and reconciliation - Assessment model structure and implementation - Parameter estimates and diagnostic results - Key findings and implications\nRecent Updates: - [Update 1] - [Update 2]\n\n\n\nBM-02: RTMB Implementation\nLead Author: [Name] Contributors: [Names] Status: [Current status] Due Date: May 1, 2026\nScope: - Model implementation in RTMB - Technical documentation - Validation against base model - Computational efficiency assessment\nRecent Updates: - [Update 1] - [Update 2]\n\n\n\nBM-03: Indices of Abundance Review\nLead Author: [Name] Contributors: [Names] Status: [Current status] Due Date: May 1, 2026\nScope: - CPUE standardization (sdmTMB, INLA approaches) - Acoustic biomass estimates (north area, age composition) - Index diagnostics and weighting recommendations - Spatio-temporal fleet integration\nRecent Updates: - [Update 1] - [Update 2]\n\n\n\nBM-04: Projections & Scenarios\nLead Author: [Name] Contributors: [Names] Status: [Current status] Due Date: May 1, 2026\nScope: - Recruitment dynamics and productivity regimes - Steepness value scenarios - Fishing mortality (F) scenarios - Reference points and management implications\nRecent Updates: - [Update 1] - [Update 2]"
+    "section": "Key Dates",
+    "text": "Key Dates\n\nPapers due: May 1, 2026\nPre-workshop review materials: May 5, 2026\nWorkshop: May 18-22, 2026\nFinal papers due: June 1, 2026"
   },
   {
-    "objectID": "Dashboard/submission_tracking_dashboard.html#data-availability-status",
-    "href": "Dashboard/submission_tracking_dashboard.html#data-availability-status",
+    "objectID": "Dashboard/submission_tracking_dashboard.html#notes",
+    "href": "Dashboard/submission_tracking_dashboard.html#notes",
     "title": "JM Benchmark Workshop 2026 - Paper Submission Tracking",
-    "section": "Data Availability Status",
-    "text": "Data Availability Status\n\n\n\n\n\n\n\n\n\nData Source\nStatus\nContact\nNotes\n\n\n\n\nNorth Chile Acoustic\n[Available/Pending]\n[Contact]\nAge composition status\n\n\nSouth Chile CPUE\n[Available/Pending]\n[Contact]\nStandardization approach\n\n\nPeru Fishery Data\n[Available/Pending]\n[Contact]\nVessels of opportunity\n\n\nObserver Data\n[Available/Pending]\n[Contact]\nSelf-sampling integration"
-  },
-  {
-    "objectID": "Dashboard/submission_tracking_dashboard.html#key-contacts",
-    "href": "Dashboard/submission_tracking_dashboard.html#key-contacts",
-    "title": "JM Benchmark Workshop 2026 - Paper Submission Tracking",
-    "section": "Key Contacts",
-    "text": "Key Contacts\n\n\n\nRole\nName\nEmail\nOrganization\n\n\n\n\nChair\nDr Jim Ianelli\n[email]\nNOAA AFSC\n\n\n[Role]\n[Name]\n[email]\n[Org]\n\n\n[Role]\n[Name]\n[email]\n[Org]"
-  },
-  {
-    "objectID": "Dashboard/submission_tracking_dashboard.html#important-notes",
-    "href": "Dashboard/submission_tracking_dashboard.html#important-notes",
-    "title": "JM Benchmark Workshop 2026 - Paper Submission Tracking",
-    "section": "Important Notes",
-    "text": "Important Notes\n\nCommunication: All updates to this dashboard should be communicated to the JM Working Group\nRevision Protocol: Papers can be revised up to May 5, 2026 (pre-workshop circulation)\nGitHub: All final papers should be submitted to the github.com/SPRFMO/JM_SCW_prep repository\nQuestions: Contact Dr Jim Ianelli for any issues or delays\n\n\nDashboard Last Updated: [DATE] Next Update: [DATE]"
+    "section": "Notes",
+    "text": "Notes\n\nUpdates in the linked Google Form flow into the Google Sheet and are pulled into this dashboard.\nIf the Sheet URL is unavailable, the dashboard automatically shows fallback sample rows."
   },
   {
     "objectID": "WorkingGroup_General/Terms_of_Reference/JMWG_ToR.html",
