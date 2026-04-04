@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - annex/**
   render:
     - index.qmd
     - WorkingGroup_General/JMWG_HCR.qmd
@@ -26,3 +28,4 @@ format:
   html:
     theme: cosmo
     toc: true
+    include-before-body: _includes/sprfmo-banner.html

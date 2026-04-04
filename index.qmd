@@ -2,6 +2,10 @@
 title: "JM SCW Home"
 ---
 
+```{=html}
+<div class="paper-title">JM SCW Documents</div>
+```
+
 Welcome to the Jack Mackerel Scientific Committee Workspace.
 
 ## Main Documents
